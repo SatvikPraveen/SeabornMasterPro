@@ -261,3 +261,7 @@ Waskom, M. L. (2021). seaborn: statistical data visualization. *JOSS*, 6(60), 30
 ## ✨ Author
 
 Made with 💙 by [Satvik Praveen](https://github.com/SatvikPraveen)
+
+---
+
+If this was useful, a star helps others find it.
